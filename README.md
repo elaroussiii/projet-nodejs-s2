@@ -46,4 +46,4 @@ DATABASE_URL="file:./dev.db"
 
 ## Auteur
 
-Hamza Chajai
+AMIR BOUAZZA EL AROUSSI
